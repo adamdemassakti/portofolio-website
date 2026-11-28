@@ -16,23 +16,23 @@ const skillDetail = document.querySelector('#skill-detail');
 const skillsDescriptions = {
     html: {
         title: 'HTML',
-        description: 'HTML digunakan untuk membangun struktur dan konten halaman website.'
+        description: 'HTML is used to build the structure and content of a website page.'
     },
     css: {
         title: 'CSS',
-        description: 'CSS digunakan untuk mengatur tampilan, warna, layout, dan animasi website.'
+        description: 'CSS is used to control the appearance, color, layout, and animations of a website.'
     },
     javascript: {
         title: 'JavaScript',
-        description: 'JavaScript digunakan untuk menambahkan interaksi dan fitur dinamis pada website.'
+        description: 'JavaScript is used to add interactivity and dynamic features to website.'
     },
     nodejs: {
         title: 'Node.js',
-        description: 'Node.js digunakan untuk menjalankan JavaScript di sisi server.'
+        description: 'Node.js is used to run JavaScript on the server side.'
     },
     postgresql: {
         title: 'PostgreSQL',
-        description: 'PostgreSQL digunakan untuk menyimpan dan mengelola data dalam database.'
+        description: 'PostgreSQL is used to store and manage data in a database.'
     }
 };
 
