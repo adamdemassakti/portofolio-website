@@ -24,7 +24,7 @@ const skillsDescriptions = {
     },
     javascript: {
         title: 'JavaScript',
-        description: 'JavaScript is used to add interactivity and dynamic features to website.'
+        description: 'JavaScript is used to add interactivity and dynamic features to websites.'
     },
     nodejs: {
         title: 'Node.js',

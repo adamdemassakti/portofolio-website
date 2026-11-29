@@ -358,11 +358,6 @@ body {
         gap: 10px;
     }
 
-    .skills-container span {
-        padding: 8px 12px;
-        font-size: 13px;
-    }
-    
     /*contact reponsive*/
     .contact-page {
         padding: 25px 5%;
@@ -406,6 +401,7 @@ body {
 .about-header {
     margin-top: 80px;
     padding: 40px;
+    text-align: center;
     animation: fadeUp 1s ease forwards;
 }
 
@@ -456,17 +452,12 @@ body {
     transition: 0.3s ease;
 }
 
-.skills-item {
-    padding: 10px;
-    background: #1e293b;
-    color: white;
-    border: 1px solid #334155;
-    border-radius: 8px;
+.skills-container .skill-item {
     cursor: pointer;
-    transition: all 0.3s ease;
 }
 
-skills-item:hover {
+.skills-container .skill-item:hover,
+.skills-container .skill-item.active {
     color: #38bdf8;
     border-color: #38bdf8;
     transform: translateY(-3px);
@@ -476,7 +467,7 @@ skills-item:hover {
     max-width: 600px;
     width: 100%;
     min-height: 120px;
-    margin: 70px auto 0;
+    margin: 40px auto 0;
     padding: 30px;
     background: #1e293b;
     border: 1px solid #334155;
@@ -484,24 +475,14 @@ skills-item:hover {
     text-align: center;
 }
 
-.skills-detail h3 {
+#skill-detail h3 {
     color: #38bdf8;
     margin-bottom: 12px;
 }
 
-.skills-detail p {
+#skill-detail p {
     color: #cbd5e1;
-    line-height: 1,7;
-}
-
-.skills-item.active {
-    color: #38bdf8;
-    border-color: #38bdf8;
-}
-
-.skills-container span:hover {
-    border-color: #38bdf8;
-    transform: translateY(-3px);
+    line-height: 1.7;
 }
 
 /*contact page*/
@@ -551,6 +532,12 @@ skills-item:hover {
     opacity: 0;
 }
 
+.contact-card svg {
+    width: 40px;
+    height: 40px;
+    margin-bottom: 15px;
+}
+
 .contact-card h2 {
     color: #38bdf8;
     margin-bottom: 15px;
@@ -578,14 +565,14 @@ skills-item:hover {
 }
 
 .contact-card:hover {
-    transform: translateY(-5px);
+    transform: translateY(-8px);
     border-color: #38bdf8;
 }
 
 
 /* footer */
 .footer {
-    padding: 8px 8%;
+    padding: 12px 8%;
     margin-top: 50px;
     background: #1e293b;
     border-top: 1px solid #334155;
@@ -604,7 +591,7 @@ skills-item:hover {
     padding: 30px 8%;
 }
 
-project-detail-header {
+.project-detail-header {
     margin-top: 80px;
     text-align: center;
     animation: fadeUp 1s ease forwards;
@@ -632,6 +619,8 @@ project-detail-header {
     max-width: 800px;
     margin: 50px auto;
     text-align: center;
+    animation: fadeUp 1s ease 0.4s forwards;
+    opacity: 0;
 }
 
 .project-preview h2 {
@@ -653,16 +642,18 @@ project-detail-header {
     background: #1e293b;
     border: 1px solid #334155;
     border-radius: 12px;
+    animation: fadeUp 1s ease 0.2s forwards;
+    opacity: 0;
 }
 
 .project-overview h2,
-.project-features {
+.project-features h2 {
     color: #38bdf8;
     margin-bottom: 20px;
 }
 
 .project-overview p,
-.project-item p {
+.feature-item p {
     color: #cbd5e1;
     line-height: 1.8;
 }
@@ -690,6 +681,8 @@ project-detail-header {
     flex-wrap: wrap;
     gap: 15px;
     margin: 50px auto;
+    animation: fadeUp 1s ease 0.6s forwards;
+    opacity: 0;
 }
 
 .project-actions a {
@@ -733,7 +726,7 @@ project-detail-header {
     }
 
     .project-preview {
-        margin: 30px;
+        margin: 30px auto;
     }
 
     .project-actions {
